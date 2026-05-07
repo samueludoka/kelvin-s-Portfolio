@@ -1,4 +1,4 @@
-.about-container {
+/* .about-container {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -20,7 +20,7 @@
     width: 500px;
     height: 500px;
     border-radius: 50%;
-    display: block;
+    display: block; */
     
   }
   .memen{
@@ -42,4 +42,53 @@
   .email-btn:hover {
     background-color: #facc15;
     transform: scale(1.05);
+  }
+  .about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 20px;
+  }
+  
+  .about-text {
+    flex: 2;
+  }
+  
+  .about-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+  }
+  
+  .about-image img {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    display: block;
+    object-fit: cover;
+  }
+  
+  
+  /* MOBILE RESPONSIVE */
+  @media (max-width: 768px) {
+    .about-container {
+      flex-direction: column;
+      text-align: center;
+      gap: 20px;
+    }
+  
+    .about-text {
+      width: 100%;
+    }
+  
+    .about-image {
+      justify-content: center;
+      width: 100%;
+    }
+  
+    .about-image img {
+      width: 250px;
+      height: 250px;
+    }
   }
