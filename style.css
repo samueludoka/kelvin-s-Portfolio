@@ -1,0 +1,45 @@
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 20px;
+  }
+  
+  .about-text {
+    flex: 2;
+  }
+  
+  .about-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;;
+  }
+  
+  .about-image img {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    display: block;
+    
+  }
+  .memen{
+    align-items: center;
+  }
+  .email-btn {
+    background-color: #f59e0b;
+    color: black;
+    width: 120px;
+    height: 35px;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .email-btn:hover {
+    background-color: #facc15;
+    transform: scale(1.05);
+  }
